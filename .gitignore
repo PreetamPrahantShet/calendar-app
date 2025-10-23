@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+.env
+.vscode/
+```
+
+3. Create a README.md file:
+````markdown
+# filepath: c:\Users\pc\calender app\README.md
+# Calendar Reminder App
+
+A simple calendar and reminder application built with Python and Tkinter.
+
+## Features
+- Monthly calendar view with navigation
+- Add and manage reminders for specific dates
+- Visual indicators for dates with reminders
+- Today's date highlighted
+- Simple console-based reminder deletion
+
+## Requirements
+- Python 3.x
+- Tkinter (usually comes with Python)
+
+## Usage
+Run the application:
+```bash
+python calendar_app.py
+```
+
+## Controls
+- Click date to view/add reminders
+- Use console commands to delete reminders (e.g., "Delete 1")
